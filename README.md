@@ -1,9 +1,5 @@
 # studyoneself.com
 
-English calling card for Study Oneself. One HTML file, no build.
+English-language Study Oneself site. GitHub Pages serves the static files from the root of `main`.
 
-On a phone, one column. From a tablet, the portrait sits beside the text and the cards sit in a row, with a gap between the portrait and the cards. On a wide screen the first view is three cover bands. The lede, the About block, the text beside the portrait, the topics, the haiku, and the We need people block grow with the column.
-
-Indexing is closed (`noindex`) until the domain `studyoneself.com` is connected. The page is published through GitHub Pages. Vladislav connects the domain.
-
-The light layout is not in this repository.
+Open `index.html` locally or run `python3 -m http.server` from the repository root. The page uses `site.css` for layout, `pause.js` for the listening practice and `haiku.js` for the animated illustration. Images and fonts are in `assets/`.

@@ -15,14 +15,17 @@
     <title>Study Oneself — Meditation for beginners</title>
 
     <link rel="icon" href="assets/symbol-night.svg" />
-    <link rel="stylesheet" href="site.css" />
+    <link rel="stylesheet" href="site.css?v=app-2" />
   </head>
   <body id="top">
     <a class="skip" href="#main">Skip to content</a>
     <header class="wrap mast">
       <nav aria-label="Site navigation">
-        <a href="#topics">Topics</a><a href="#author">Author</a
-        ><a href="#social">Social</a><a href="#team">Team</a>
+        <a href="#author">Author</a>
+        <a href="#app">App</a>
+        <a href="#topics">Topics</a>
+        <a href="#social">Social</a>
+        <a href="#team">Team</a>
       </nav>
     </header>
     <main id="main">
@@ -50,7 +53,7 @@
         <p>The sounds around you are all you need for this practice. Get comfortable and let your eyes rest away from the screen. Take as long as you like between prompts.</p>
       </div>
       <button class="listening-back" type="button" hidden>Finish now</button>
-      <a hidden class="listening-next" href="#topics">Explore the topics ↓</a>
+      <a hidden class="listening-next" href="#app">Explore the app ↓</a>
     </div>
     <button class="listening-art" type="button" aria-describedby="listening-hint" hidden>
       <span class="listening-scene" aria-hidden="true">
@@ -68,6 +71,110 @@
     <noscript><p>Listen to a sound nearby, then to sounds farther away. For a few moments, let them sound together.</p></noscript>
   </div>
 </section>
+      <section id="app" class="wrap mobile-app" aria-labelledby="app-title">
+        <div class="app-intro">
+          <div>
+            <p class="kicker"><i></i>Mobile app</p>
+            <h2 id="app-title">Study Oneself</h2>
+            <p class="app-status">
+              <strong>The app is still in development.</strong>
+              It’s not yet available on the App&nbsp;Store or Google&nbsp;Play.
+            </p>
+            <a class="text-link" href="#screens">
+              Explore the screens <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+          <div class="app-lead">
+            <p><em>“Does your breathing feel calmer?”</em></p>
+            <p>
+              During a meditation, your guide asks a question and waits for you
+              to tap “Yes” or “No.” What you hear next depends on your answer.
+            </p>
+          </div>
+        </div>
+        <div class="app-modes">
+          <article>
+            <svg class="app-icon" viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M13 26v-3a11 11 0 0 1 22 0v3" />
+              <path d="M17 23h2v10h-2a4 4 0 0 1-4-4v-2a4 4 0 0 1 4-4Zm14 0h-2v10h2a4 4 0 0 0 4-4v-2a4 4 0 0 0-4-4Z" />
+              <circle cx="24" cy="27.5" r="2.5" />
+            </svg>
+            <h3>Listen at your own pace</h3>
+            <p>
+              Take as much time as you need between prompts. Tap the screen
+              when you’re ready to continue. You can listen to breathing
+              exercises offline.
+            </p>
+          </article>
+          <article>
+            <svg class="app-icon" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="19.5" y="11" width="9" height="16" rx="4.5" />
+              <path d="M15 22a9 9 0 0 0 18 0M24 31v5m-5 0h10" />
+              <circle cx="24" cy="18" r="2.5" />
+            </svg>
+            <h3>Record your own meditation</h3>
+            <p>
+              Record prompts and questions in your own voice. In the studio,
+              add pauses and choose what the listener hears after each answer.
+            </p>
+          </article>
+        </div>
+
+        <section class="app-gallery" aria-labelledby="screens">
+          <h3 id="screens">App screens</h3>
+          <p>Choose a screen, then tap the image to open the viewer. Use “Zoom 1.5×” for a closer look. The screenshots are in Russian.</p>
+          <div class="app-showcase">
+            <div class="app-choices" role="group" aria-label="App screens" hidden>
+              <button type="button" aria-controls="app-catalog">
+                <span><span>Meditation </span>catalog</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+              <button type="button" aria-controls="app-question">
+                <span><span>Your guide’s </span>question</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+              <button type="button" aria-controls="app-steps">
+                <span><span>Practice </span>steps</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+              <button type="button" aria-controls="app-recording">
+                <span>Voice<span> recording</span></span>
+                <span aria-hidden="true">↗</span>
+              </button>
+            </div>
+            <div class="app-shots" aria-live="polite">
+              <figure id="app-catalog">
+                <a href="assets/screens/catalog.png" aria-label="Open the meditation catalog screenshot">
+                  <img src="assets/screens/catalog.png" width="1320" height="2868" loading="lazy"
+                    alt="The meditation catalog with a search field and covers for the albums “Rhythm of Breath” and “A Midday Pause.”" />
+                </a>
+                <figcaption>Choosing an album</figcaption>
+              </figure>
+              <figure id="app-question">
+                <a href="assets/screens/question.png" aria-label="Open the question screenshot">
+                  <img src="assets/screens/question.png" width="1320" height="2868" loading="lazy"
+                    alt="The guide asks “Does your breathing feel calmer?” There are two buttons for “Yes” and “No.”" />
+                </a>
+                <figcaption>Answering with a tap</figcaption>
+              </figure>
+              <figure id="app-steps">
+                <a href="assets/screens/steps.png" aria-label="Open the practice editor screenshot">
+                  <img src="assets/screens/steps.png" width="1320" height="2868" loading="lazy"
+                    alt="The steps in “Evening Stillness” include a recording, a pause and a question." />
+                </a>
+                <figcaption>Arranging steps in the editor</figcaption>
+              </figure>
+              <figure id="app-recording">
+                <a href="assets/screens/recording.png" aria-label="Open the voice recorder screenshot">
+                  <img src="assets/screens/recording.png" width="1320" height="2868" loading="lazy"
+                    alt="The voice recorder with a timer, an audio waveform and a stop button." />
+                </a>
+                <figcaption>Recording your voice in the studio</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+      </section>
       <section class="topics" id="topics">
         <div class="wrap">
           <h2>Topics</h2>
@@ -263,5 +370,20 @@
         ><img src="assets/logo-horizontal-night.svg" alt="Study Oneself" /></a
       ><a href="#top">Back to top ↑</a>
     </footer>
-  <script src="pause.js"></script><script src="feelers.js"></script></body>
+    <dialog id="app-viewer" aria-labelledby="viewer-title">
+      <div class="viewer-toolbar">
+        <h2 id="viewer-title">Screen preview</h2>
+        <button type="button" aria-controls="viewer-image" data-reset="Zoom out" id="viewer-zoom">
+          Zoom 1.5×
+        </button>
+        <form method="dialog">
+          <button autofocus>Close <span aria-hidden="true">×</span></button>
+        </form>
+      </div>
+      <section id="viewer-image" tabindex="0" aria-label="App screenshot"></section>
+    </dialog>
+    <script src="pause.js"></script>
+    <script src="feelers.js"></script>
+    <script src="gallery.js?v=app-2"></script>
+  </body>
 </html>
